@@ -1,0 +1,1 @@
+This is the (sparse) documentation for Karrot Object Notation.
