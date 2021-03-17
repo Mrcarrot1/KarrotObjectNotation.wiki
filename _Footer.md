@@ -1,0 +1,1 @@
+This is poorly-written documentation for a poorly-written library.
