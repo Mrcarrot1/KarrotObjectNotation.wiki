@@ -1,0 +1,14 @@
+Values are just that- a value in a node.
+
+Each instance of the `KONNode` class contains a dictionary of values. A value may be queried by its key.
+Only one value may have a given key in a node. Attempting to add another one causes an error.
+
+Values are represented by the following syntax:
+```
+Node
+{
+    key = value
+}
+```
+Values and their keys are stored as strings in the `KONNode` class.
+They are accessible in the dictionary `KONNode.Values`.
