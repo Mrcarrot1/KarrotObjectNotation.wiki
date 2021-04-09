@@ -25,6 +25,7 @@ RootNode
         item1
         item2
     ]
-}```
+}
+```
 
 For help with more specific syntax elements, see the individual pages on those elements.
