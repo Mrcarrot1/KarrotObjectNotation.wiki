@@ -12,3 +12,4 @@ Node
 ```
 Values and their keys are stored as strings in the `KONNode` class.
 They are accessible in the dictionary `KONNode.Values`.
+As of KON v0.1.2, multiline values are supported. The `KONParser` and `KONWriter` classes will automatically handle this in most cases, but should you need to edit files directly, a line break is represented by the string `\n`.
