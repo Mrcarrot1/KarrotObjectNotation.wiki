@@ -4,3 +4,5 @@ Please note that using this library is a very bad idea.
 I created it for my personal projects, and you may need additional functionality that would be better served by a different language.
 
 KON is available exclusively for .NET Core 5.0 or newer.
+
+It can be installed from [[this page|https://www.nuget.org/packages/KarrotObjectNotation/]] on the NuGet website.
