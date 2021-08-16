@@ -9,4 +9,4 @@ Array
     //etc.
 ]
 ```
-Arrays may only exist inside nodes. The arrays in a node are stored in the list `KONNode.Arrays`.
+Arrays may exist only inside nodes. The arrays in a node are stored in the list `KONNode.Arrays`.
