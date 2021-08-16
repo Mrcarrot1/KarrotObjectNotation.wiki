@@ -3,7 +3,7 @@ KON is relatively easy to use in a program.
 Data can be read from files using the `KONParser` class.
 Pass a string argument into `KONParser.Parse` to obtain the `KONNode` your KON file represents. The method `KONParser.TryParse` is also available.
 
-A KONNode contains a number of collections. The Dictionary `Values` within a node contains all of the values in a node. Note that these may require conversion from string to other data types. The List `Children` contains all of a node's subnodes. The List `Arrays` contains all of the `KONArray`s within a node.
+A KONNode contains a number of collections. The Dictionary `Values` within a node contains all of the values in a node. As of KON 1.0, values are of the type `IKONValue`, which must be converted to `KONValue<T>` to be used. This allows for non-string data types. The List `Children` contains all of a node's subnodes. The List `Arrays` contains all of the `KONArray`s within a node.
 
 As of KON 0.1.3, the `KONArray` class is enumerable, allowing its items to be accessed with `foreach`.
 
