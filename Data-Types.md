@@ -17,6 +17,6 @@ KON supports two different methods of declaring values with numeric or boolean t
 
 To disable implicit typing, use the setting `KONParserOptions.AllowImplicitTyping`.
 
-In the code, some changes have been made to support multiple data types. While nodes and arrays used to have string values, they now have `KONValue<T>` values. To use a value with its correct type, first convert it from the `IKONValue` object used in the list or dictionary, and then either use the Value property of the `KONValue<T>` object.
+In the code, some changes have been made to support multiple data types. While nodes and arrays used to have string values, they now have `KONValue<T>` values. To use a value with its correct type, first convert it from the `IKONValue` object used in the list or dictionary, and then use the Value property of the `KONValue<T>` object.
 
 To add an item to a node or array, the same methods as before may be used for string values. However, for any other data types, you must instead pass a `new KONValue<T>(value)`.
