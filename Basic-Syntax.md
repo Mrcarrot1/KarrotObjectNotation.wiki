@@ -19,7 +19,7 @@ RootNode
         key1 = value1
         key2 = value2
     }
-    //Arrays represent a list of strings
+    //Arrays represent a list of values
     Array
     [
         item1
