@@ -31,5 +31,6 @@ Inline syntax:
 ```
 RootNode { key1 = value1; ChildNode { key1 = value1; key2 = value2; } Array [ item1; item2; ] }
 ```
+Note that while the inline syntax is supported by the parser, the writer does not support it and will use the multiline syntax.
 
 For help with more specific syntax elements, see the individual pages on those elements.
