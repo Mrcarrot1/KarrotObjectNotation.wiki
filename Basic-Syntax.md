@@ -1,6 +1,6 @@
 KON is a very simple system of representing data. All values are stored as strings of text.
 
-KON parses line-by-line. This means that line breaks are significant characters and may not be omitted. Blank lines, however, are permitted.
+KON parses line-by-line. This means that line breaks are significant characters and may not be omitted. As of KON 1.0, this rule has been relaxed. KON files may now be written without line breaks so long as semicolons are placed at the end of values in a node or array. Blank lines are permitted.
 
 KON data is conventionally stored in plaintext files with the extension `.kon`. This is, however, not mandatory, and any file extension may be used.
 
@@ -26,6 +26,10 @@ RootNode
         item2
     ]
 }
+```
+Inline syntax:
+```
+RootNode { key1 = value1; ChildNode { key1 = value1; key2 = value2; } Array [ item1; item2; ] }
 ```
 
 For help with more specific syntax elements, see the individual pages on those elements.
