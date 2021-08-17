@@ -4,7 +4,7 @@ KON parses line-by-line. This means that line breaks are significant characters 
 
 KON data is conventionally stored in plaintext files with the extension `.kon`. This is, however, not mandatory, and any file extension may be used.
 
-KON comments are marked by a line beginning with `//`. Comments must be placed on their own line and will be read as part of the line if they are not.
+KON comments are marked by the characters `//`. The syntax does not support multiline comments.
 
 The general structure of a KON file is as follows:
 ```
@@ -31,6 +31,5 @@ Inline syntax:
 ```
 RootNode { key1 = value1; ChildNode { key1 = value1; key2 = value2; } Array [ item1; item2; ] }
 ```
-Note that while the inline syntax is supported by the parser, the writer does not support it and will use the multiline syntax.
 
 For help with more specific syntax elements, see the individual pages on those elements.
