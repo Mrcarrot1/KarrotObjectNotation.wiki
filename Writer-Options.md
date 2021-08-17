@@ -6,6 +6,6 @@ As of KON 1.0, each instance of the `KONWriter` class contains an instance of th
 
 * `CaseWriteMode` `ValueWriteMode`: Determines the case the writer will use when writing values. Default value: `CaseWriteMode.KeepOriginal`.
 
-* `bool` `JSONInline`: Determines whether the parser will write JSON objects in a single line. Default value: `False`.
+* `bool` `Inline`: Determines whether the parser will write KON nodes and JSON objects on a single line. Default value: `False`.
 
-* `bool` `JSONArrayInline`: Determines whether the parser will write JSON arrays in a single line. Default value: `True`.
+* `bool` `ArrayInline`: Determines whether the parser will write KON and JSON arrays on a single line. Default value: `True`.
