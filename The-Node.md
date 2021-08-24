@@ -10,4 +10,3 @@ NodeTitle
     //Node contents
 }
 ```
-Please note that KON parses line-by-line, so the common practice in many C-like languages of placing the opening brace ({) on the same line as the name will not work and will cause errors.
