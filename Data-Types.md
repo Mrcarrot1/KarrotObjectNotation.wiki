@@ -2,14 +2,17 @@ As of KON 1.0, multiple data types are supported.
 
 
 KON's supported data types are:
-* `int`    (%)
-* `uint`   (%^)
-* `long`   (&)
-* `ulong`  (&^)
-* `float`  (!)
-* `double` (#)
-* `bool`   (@)
-* `string` ($)
+* `int`        (%)
+* `uint`       (%^)
+* `short`      (~)
+* `ushort`     (~^)
+* `long`       (&)
+* `ulong`      (&^)
+* `BigInteger` (&*)
+* `float`      (!)
+* `double`     (#)
+* `bool`       (@)
+* `string`     ($)
 * `null`
 
 
