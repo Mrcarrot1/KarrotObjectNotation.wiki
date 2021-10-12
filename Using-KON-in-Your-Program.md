@@ -11,4 +11,4 @@ To write a KON node to a file, the `KONWriter` class is used. The most useful me
 
 As of KON 0.1.1, the parsing and writing methods are non-static, which means that an object reference is required to use them. This was done in order to provide better options for parsing.
 
-Parsing and writing options currently consist of the ability to change what the parser and writer do with the case of a given string in a KON file. You may wish to import all node titles as uppercase, for instance. This can be easily changed by changing the value of the read mode or write mode variable for node names, keys, or values. This can be done at initialization or after the object has been created.
+Parsing and writing options currently consist of the ability to change what the parser and writer do with the case of a given string in a KON file. You may wish to import all node titles as uppercase, for instance. This can be easily changed by changing the value of the read mode or write mode variable for node names, keys, or values. This can be done at initialization or after the object has been created. For a full list of options, see [[Parser Options]] and [[Writer Options]]. 
