@@ -6,4 +6,4 @@ As of KON 1.0, each instance of the `KONParser` class contains an instance of th
 
 * `CaseReadMode` `ValueReadMode`: Determines how the parser will read the case of values. Default value: `CaseReadMode.KeepOriginal`
 
-* `bool` `AllowImplicitTyping`: Whether or not the parser should use [[implicit typing|Data Types]]. Default value: `True`.
+* `bool` `AllowImplicitTyping`: Whether or not the parser should use [[implicit typing|Data Types]]. Default value: `true`.
