@@ -38,4 +38,4 @@ Node {
     ...
 }
 ```
-Node and array names should be in either PascalCase or UPPER_SNAKE_CASE.
+Node and array names should be in either `PascalCase` or `UPPER_SNAKE_CASE`. Value names should be in `camelCase`.
