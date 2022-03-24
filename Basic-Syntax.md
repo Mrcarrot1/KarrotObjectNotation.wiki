@@ -1,4 +1,4 @@
-KON is a very simple system of representing data. All values are stored as strings of text.
+KON is a very simple system of representing data. All values are repesented as strings of text. For more complex datatypes, a node containing the necessary information to reconstruct the object should be stored.
 
 KON parses line-by-line. This means that line breaks are significant characters and may not be omitted. As of KON 1.0, this rule has been relaxed. KON files may now be written without line breaks so long as semicolons `;` are placed at the end of values in a node or array. Blank lines are permitted.
 
